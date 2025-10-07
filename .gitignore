@@ -1,0 +1,34 @@
+# Executables
+backend_server
+load_balancer
+
+# Object files (anywhere)
+*.o
+**/*.o
+
+# Log files
+*.log
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build directories
+build/
+bin/
+obj/
+
+# Core dumps
+core
+core.*
+
+# Valgrind output
+vgcore.*
+*.valgrind
